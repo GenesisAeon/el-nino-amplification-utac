@@ -6,6 +6,9 @@ pre-industrial millennium baseline, plus a real complication from the
 same research group's deeper paleorecord. **Deliberately has no
 UTAC/CREP/AFET bridge** — see [DISCLAIMER.md](DISCLAIMER.md) for why.
 
+For a plain-language explanation of the same topic (German, no jargon,
+written for general audiences), see [WHITEPAPER.md](WHITEPAPER.md).
+
 ## Where this package came from
 
 Johann shared a scinexx.de article on Cole et al. (2026, *Science*). A

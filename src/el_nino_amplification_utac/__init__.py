@@ -45,7 +45,7 @@ from .modern_amplification import (
     years_of_modern_record,
 )
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 __all__ = [
     "COLE_2026_CITATION",

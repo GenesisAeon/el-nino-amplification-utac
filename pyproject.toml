@@ -1,6 +1,6 @@
 [project]
 name = "el-nino-amplification-utac"
-version = "1.0.0"
+version = "1.0.1"
 description = "Real coral-paleorecord evidence for El Nino/ENSO amplification (Cole et al. 2026 Science: ~40% stronger last 40yrs vs pre-industrial millennium; Tripp et al. 2026 GRL: 4000BP La Nina-skewed complication), no UTAC/CREP/AFET bridge"
 readme = "README.md"
 license = { text = "MIT" }
