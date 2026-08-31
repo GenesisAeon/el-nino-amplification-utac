@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Römer
+    given-names: Johann
+    affiliation: "MOR Research Collective"
+title: "el-nino-amplification-utac"
+version: "1.0.0"
+date-released: "2026-08-31"
+url: "https://github.com/GenesisAeon/el-nino-amplification-utac"
+repository-code: "https://github.com/GenesisAeon/el-nino-amplification-utac"
+license: MIT
+abstract: "Real coral-paleorecord evidence that El Nino events over the last 40 years are ~40% stronger than the pre-industrial millennium baseline (Cole et al. 2026, Science), plus a real complication from the same method extended to ~4000 years before present showing La-Nina-skewed variability (Tripp et al. 2026, GRL). Deliberately no UTAC/CREP/AFET bridge and no invented Gamma value -- see DISCLAIMER.md. GenesisAeon P118."
+keywords:
+  - GenesisAeon
+  - P118
+  - climate
+  - El Nino
+  - ENSO
+  - paleoclimate
+  - coral
+  - open-science
+references:
+  - type: article
+    title: "Recent strengthening of eastern Pacific ENSO is unprecedented in the last millennium paleorecord"
+    authors:
+      - name: "Cole, J.E."
+      - name: "Stevenson-Karl, S."
+      - name: "Dyez, K."
+      - name: "Tripp, C.J."
+    year: 2026
+    journal: "Science"
+    doi: "10.1126/science.ady2660"
+  - type: article
+    title: "Eastern Pacific Corals Track Robust ENSO Variability and Stronger La Nina Events 4,000 Years Before Present"
+    authors:
+      - name: "Tripp, C.J."
+      - name: "Cole, J.E."
+      - name: "Tudhope, A.W."
+    year: 2026
+    journal: "Geophysical Research Letters"
+    doi: "10.1029/2025GL119006"
