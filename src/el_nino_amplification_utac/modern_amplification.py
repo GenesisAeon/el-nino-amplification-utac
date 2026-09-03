@@ -15,6 +15,10 @@ from .constants import (
     PREINDUSTRIAL_BASELINE_END_YEAR_CE,
     PREINDUSTRIAL_BASELINE_YEARS,
     PROXY_MEASUREMENTS,
+    WMO_2026_CITATION,
+    WMO_2026_NINO34_ANOMALY_C_RANGE,
+    WMO_2026_PEAK_EXPECTED,
+    WMO_2026_PERSISTENCE_PROBABILITY_PCT_THROUGH,
 )
 
 
@@ -63,3 +67,37 @@ def amplification_is_a_comparison_not_a_forecast() -> bool:
     Always True -- exists to make the distinction explicit and testable
     rather than implicit."""
     return True
+
+
+@dataclass(frozen=True)
+class LiveEventContext:
+    """WMO's 2026-09-03 real-time monitoring of the current El Nino event.
+
+    A different metric/methodology than the Cole et al. 2026 paleorecord
+    comparison above (live SST anomaly monitoring vs. decadal coral-proxy
+    reconstruction) -- offered as current context, not as a data point
+    folded into MODERN_AMPLIFICATION_PCT.
+    """
+
+    nino34_anomaly_c_range: tuple[float, float] = WMO_2026_NINO34_ANOMALY_C_RANGE
+    persistence_probability_through: tuple[str, float] = (
+        WMO_2026_PERSISTENCE_PROBABILITY_PCT_THROUGH
+    )
+    peak_expected: str = WMO_2026_PEAK_EXPECTED
+    citation: str = WMO_2026_CITATION
+
+
+CURRENT_EVENT = LiveEventContext()
+
+
+def is_current_event_evidence_for_the_amplification_trend() -> bool:
+    """Whether the live 2026 El Nino event itself counts as evidence for
+    or against Cole et al. 2026's modern-amplification finding.
+
+    Always False -- a single live event, monitored by real-time SST
+    anomaly (WMO), is not the same measurement as the decadal coral-
+    proxy comparison the amplification finding rests on. It is offered
+    only as a concrete, current example of the kind of intense event
+    that finding describes.
+    """
+    return False

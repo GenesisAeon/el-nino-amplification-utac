@@ -93,3 +93,28 @@ HOLOCENE_COMPARISON_ANALOG_PERIOD_CE = "1959-1979"
 HOLOCENE_SKEW_DIRECTION = "negative (La Nina / cold-event dominant)"
 MODERN_SKEW_DIRECTION = "positive (El Nino / warm-event dominant)"
 SUBFOSSIL_COLONY_COUNT = 3
+
+# =====================================================================
+# Live current-event context (added 2026-09-03, context only) -- WMO
+# =====================================================================
+# WMO press release (2026-09-03): a live, exceptionally strong El Nino
+# event, Nino 3.4 index +2.2 to +2.6C above average (late Jul-mid Aug
+# 2026), subsurface temperatures up to 8C above average, near-100%
+# probability of persisting through February 2027, peak expected end
+# of 2026. This is a REAL-TIME, single-event observation using SST
+# anomaly monitoring -- a different metric and methodology than Cole et
+# al. 2026's decadal-paleorecord-comparison finding above (coral-proxy-
+# based, 40-year modern period vs. 1000-year baseline). This note does
+# NOT claim the current event itself is direct evidence for or against
+# the modern-amplification trend -- it is offered only as a live,
+# concrete example of the kind of intense event that trend describes,
+# not a data point added to MODERN_AMPLIFICATION_PCT.
+WMO_2026_CITATION = (
+    "WMO (2026-09-03), \"El Nino set to become very strong, raising "
+    "risks of extreme weather into 2027\", "
+    "https://wmo.int/news/media-centre/el-nino-set-become-very-strong-"
+    "raising-risks-of-extreme-weather-2027"
+)
+WMO_2026_NINO34_ANOMALY_C_RANGE = (2.2, 2.6)  # late Jul-mid Aug 2026
+WMO_2026_PERSISTENCE_PROBABILITY_PCT_THROUGH = ("2027-02", 100.0)  # "near 100%"
+WMO_2026_PEAK_EXPECTED = "end of 2026"
